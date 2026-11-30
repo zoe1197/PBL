@@ -40,5 +40,8 @@ AP Bio CED: 7.2,7.3,7.4,7.5,7.6,7.7,7.9
 AP Stats CED: Chi-square GOF, null hypothesis, p-value, replication, sampling variability
 
 ## How to cite this demo
-This is an original PBL instructional prototype inspired by BIG-GAME serious game framework and OpenSciEd storyline principles.
+This is an original PBL instructional prototype inspired by BIG-GAME(Tramonti et al., 2024) serious game framework and OpenSciEd storyline principles.
+
+## References
+[1] Tramonti, M.; Dochshanov, A. M.; Callaghan, P. Game on for Climate Action: Big Game Delivers Engaging STEM Learning. *Education Sciences* 2024, 14, 893. https://doi.org/10.3390/educsci14080893
 

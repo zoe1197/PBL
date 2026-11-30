@@ -1,0 +1,28 @@
+# config_popgen.yaml — STUDENT EDIT ONLY THIS FILE, NO CODE
+# Population genetic simulation: HWE, selection, drift, migration
+# All units are allele frequencies and absolute counts
+
+# Starting population
+p_initial: 0.6
+N: 200
+generations: 50
+replicates: 5
+
+# Fitness w (1 = maximum fitness)
+w_AA: 1.0
+w_Aa: 1.0
+w_aa: 0.7
+
+# Migration / gene flow
+migration_rate: 0.0
+p_migrant_pool: 0.5
+
+# Chi-square observed data for gate1 test
+obs_AA: 65
+obs_Aa: 90
+obs_aa: 45
+
+# Output control
+export_csv: True
+plot_trajectories: True
+seed: null # null = random; set integer for reproducible demo
