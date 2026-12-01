@@ -1,0 +1,30 @@
+# config_popgen.yaml — STUDENTS EDIT ONLY THIS FILE, NO CODE
+# Allele A = RESISTANCE allele, allele a = SUSCEPTIBLE allele. p = frequency of A.
+
+# ---- Gate 1: Baseline audit (diploid host cohort, genotype counts) ----
+obs_AA: 65
+obs_Aa: 90
+obs_aa: 45
+hwe_use_estimated_p: true   # true: estimate p from the counts (df=1). false: use p_assumed (df=2)
+p_assumed: 0.6              # only used when hwe_use_estimated_p is false
+
+# ---- Act 2: One drug, bacteria on the ward (haploid) ----
+p_initial: 0.01             # starting fraction of resistant cells
+N: 200                      # population size (try 20, 200, 2000: what changes?)
+generations: 50
+replicates: 8
+w_A: 1.0                    # fitness of resistant cells while drug is ON
+w_a: 0.85                   # fitness of susceptible cells while drug is ON (selection coefficient s = 0.15)
+migration_rate: 0.0         # fraction of each generation arriving from outside
+p_migrant_pool: 0.5         # resistant fraction among arrivals
+
+# ---- Act 3: Your 24-month strategy (list of phases, run in order) ----
+# Drug OFF phase: resistance often has a cost, so A can be slightly less fit than a.
+strategy:
+  - {name: "Drug 1 on",  gens: 15, w_A: 1.0,  w_a: 0.85}
+  - {name: "Drug holiday", gens: 15, w_A: 0.85, w_a: 1.0}
+  - {name: "Drug 1 on",  gens: 15, w_A: 1.0,  w_a: 0.85}
+
+# ---- Output ----
+export_csv: true
+seed: null                  # null = random; integer = reproducible demo

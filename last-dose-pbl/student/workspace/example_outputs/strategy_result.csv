@@ -1,0 +1,369 @@
+replicate,generation,p,phase
+0,0,0.01,start
+0,1,0.01,Drug 1 on
+0,2,0.005,Drug 1 on
+0,3,0.01,Drug 1 on
+0,4,0.0,Drug 1 on
+0,5,0.0,Drug 1 on
+0,6,0.0,Drug 1 on
+0,7,0.0,Drug 1 on
+0,8,0.0,Drug 1 on
+0,9,0.0,Drug 1 on
+0,10,0.0,Drug 1 on
+0,11,0.0,Drug 1 on
+0,12,0.0,Drug 1 on
+0,13,0.0,Drug 1 on
+0,14,0.0,Drug 1 on
+0,15,0.0,Drug 1 on
+0,16,0.0,Drug holiday
+0,17,0.0,Drug holiday
+0,18,0.0,Drug holiday
+0,19,0.0,Drug holiday
+0,20,0.0,Drug holiday
+0,21,0.0,Drug holiday
+0,22,0.0,Drug holiday
+0,23,0.0,Drug holiday
+0,24,0.0,Drug holiday
+0,25,0.0,Drug holiday
+0,26,0.0,Drug holiday
+0,27,0.0,Drug holiday
+0,28,0.0,Drug holiday
+0,29,0.0,Drug holiday
+0,30,0.0,Drug holiday
+0,31,0.0,Drug 1 on
+0,32,0.0,Drug 1 on
+0,33,0.0,Drug 1 on
+0,34,0.0,Drug 1 on
+0,35,0.0,Drug 1 on
+0,36,0.0,Drug 1 on
+0,37,0.0,Drug 1 on
+0,38,0.0,Drug 1 on
+0,39,0.0,Drug 1 on
+0,40,0.0,Drug 1 on
+0,41,0.0,Drug 1 on
+0,42,0.0,Drug 1 on
+0,43,0.0,Drug 1 on
+0,44,0.0,Drug 1 on
+0,45,0.0,Drug 1 on
+1,0,0.01,start
+1,1,0.03,Drug 1 on
+1,2,0.02,Drug 1 on
+1,3,0.02,Drug 1 on
+1,4,0.015,Drug 1 on
+1,5,0.025,Drug 1 on
+1,6,0.04,Drug 1 on
+1,7,0.03,Drug 1 on
+1,8,0.05,Drug 1 on
+1,9,0.055,Drug 1 on
+1,10,0.075,Drug 1 on
+1,11,0.11,Drug 1 on
+1,12,0.155,Drug 1 on
+1,13,0.255,Drug 1 on
+1,14,0.29,Drug 1 on
+1,15,0.3,Drug 1 on
+1,16,0.24,Drug holiday
+1,17,0.195,Drug holiday
+1,18,0.22,Drug holiday
+1,19,0.2,Drug holiday
+1,20,0.155,Drug holiday
+1,21,0.145,Drug holiday
+1,22,0.14,Drug holiday
+1,23,0.115,Drug holiday
+1,24,0.115,Drug holiday
+1,25,0.07,Drug holiday
+1,26,0.075,Drug holiday
+1,27,0.055,Drug holiday
+1,28,0.055,Drug holiday
+1,29,0.05,Drug holiday
+1,30,0.03,Drug holiday
+1,31,0.035,Drug 1 on
+1,32,0.055,Drug 1 on
+1,33,0.09,Drug 1 on
+1,34,0.075,Drug 1 on
+1,35,0.075,Drug 1 on
+1,36,0.085,Drug 1 on
+1,37,0.125,Drug 1 on
+1,38,0.145,Drug 1 on
+1,39,0.18,Drug 1 on
+1,40,0.165,Drug 1 on
+1,41,0.185,Drug 1 on
+1,42,0.23,Drug 1 on
+1,43,0.255,Drug 1 on
+1,44,0.315,Drug 1 on
+1,45,0.3,Drug 1 on
+2,0,0.01,start
+2,1,0.005,Drug 1 on
+2,2,0.0,Drug 1 on
+2,3,0.0,Drug 1 on
+2,4,0.0,Drug 1 on
+2,5,0.0,Drug 1 on
+2,6,0.0,Drug 1 on
+2,7,0.0,Drug 1 on
+2,8,0.0,Drug 1 on
+2,9,0.0,Drug 1 on
+2,10,0.0,Drug 1 on
+2,11,0.0,Drug 1 on
+2,12,0.0,Drug 1 on
+2,13,0.0,Drug 1 on
+2,14,0.0,Drug 1 on
+2,15,0.0,Drug 1 on
+2,16,0.0,Drug holiday
+2,17,0.0,Drug holiday
+2,18,0.0,Drug holiday
+2,19,0.0,Drug holiday
+2,20,0.0,Drug holiday
+2,21,0.0,Drug holiday
+2,22,0.0,Drug holiday
+2,23,0.0,Drug holiday
+2,24,0.0,Drug holiday
+2,25,0.0,Drug holiday
+2,26,0.0,Drug holiday
+2,27,0.0,Drug holiday
+2,28,0.0,Drug holiday
+2,29,0.0,Drug holiday
+2,30,0.0,Drug holiday
+2,31,0.0,Drug 1 on
+2,32,0.0,Drug 1 on
+2,33,0.0,Drug 1 on
+2,34,0.0,Drug 1 on
+2,35,0.0,Drug 1 on
+2,36,0.0,Drug 1 on
+2,37,0.0,Drug 1 on
+2,38,0.0,Drug 1 on
+2,39,0.0,Drug 1 on
+2,40,0.0,Drug 1 on
+2,41,0.0,Drug 1 on
+2,42,0.0,Drug 1 on
+2,43,0.0,Drug 1 on
+2,44,0.0,Drug 1 on
+2,45,0.0,Drug 1 on
+3,0,0.01,start
+3,1,0.015,Drug 1 on
+3,2,0.015,Drug 1 on
+3,3,0.005,Drug 1 on
+3,4,0.005,Drug 1 on
+3,5,0.01,Drug 1 on
+3,6,0.015,Drug 1 on
+3,7,0.005,Drug 1 on
+3,8,0.005,Drug 1 on
+3,9,0.005,Drug 1 on
+3,10,0.02,Drug 1 on
+3,11,0.03,Drug 1 on
+3,12,0.06,Drug 1 on
+3,13,0.065,Drug 1 on
+3,14,0.125,Drug 1 on
+3,15,0.165,Drug 1 on
+3,16,0.175,Drug holiday
+3,17,0.185,Drug holiday
+3,18,0.135,Drug holiday
+3,19,0.155,Drug holiday
+3,20,0.11,Drug holiday
+3,21,0.11,Drug holiday
+3,22,0.1,Drug holiday
+3,23,0.115,Drug holiday
+3,24,0.115,Drug holiday
+3,25,0.1,Drug holiday
+3,26,0.085,Drug holiday
+3,27,0.06,Drug holiday
+3,28,0.06,Drug holiday
+3,29,0.07,Drug holiday
+3,30,0.075,Drug holiday
+3,31,0.07,Drug 1 on
+3,32,0.1,Drug 1 on
+3,33,0.095,Drug 1 on
+3,34,0.11,Drug 1 on
+3,35,0.11,Drug 1 on
+3,36,0.14,Drug 1 on
+3,37,0.15,Drug 1 on
+3,38,0.21,Drug 1 on
+3,39,0.245,Drug 1 on
+3,40,0.27,Drug 1 on
+3,41,0.31,Drug 1 on
+3,42,0.37,Drug 1 on
+3,43,0.42,Drug 1 on
+3,44,0.46,Drug 1 on
+3,45,0.51,Drug 1 on
+4,0,0.01,start
+4,1,0.02,Drug 1 on
+4,2,0.03,Drug 1 on
+4,3,0.02,Drug 1 on
+4,4,0.025,Drug 1 on
+4,5,0.03,Drug 1 on
+4,6,0.03,Drug 1 on
+4,7,0.065,Drug 1 on
+4,8,0.11,Drug 1 on
+4,9,0.105,Drug 1 on
+4,10,0.14,Drug 1 on
+4,11,0.15,Drug 1 on
+4,12,0.15,Drug 1 on
+4,13,0.155,Drug 1 on
+4,14,0.18,Drug 1 on
+4,15,0.19,Drug 1 on
+4,16,0.2,Drug holiday
+4,17,0.165,Drug holiday
+4,18,0.13,Drug holiday
+4,19,0.11,Drug holiday
+4,20,0.06,Drug holiday
+4,21,0.035,Drug holiday
+4,22,0.02,Drug holiday
+4,23,0.025,Drug holiday
+4,24,0.025,Drug holiday
+4,25,0.04,Drug holiday
+4,26,0.045,Drug holiday
+4,27,0.02,Drug holiday
+4,28,0.01,Drug holiday
+4,29,0.005,Drug holiday
+4,30,0.01,Drug holiday
+4,31,0.005,Drug 1 on
+4,32,0.0,Drug 1 on
+4,33,0.0,Drug 1 on
+4,34,0.0,Drug 1 on
+4,35,0.0,Drug 1 on
+4,36,0.0,Drug 1 on
+4,37,0.0,Drug 1 on
+4,38,0.0,Drug 1 on
+4,39,0.0,Drug 1 on
+4,40,0.0,Drug 1 on
+4,41,0.0,Drug 1 on
+4,42,0.0,Drug 1 on
+4,43,0.0,Drug 1 on
+4,44,0.0,Drug 1 on
+4,45,0.0,Drug 1 on
+5,0,0.01,start
+5,1,0.015,Drug 1 on
+5,2,0.015,Drug 1 on
+5,3,0.01,Drug 1 on
+5,4,0.005,Drug 1 on
+5,5,0.0,Drug 1 on
+5,6,0.0,Drug 1 on
+5,7,0.0,Drug 1 on
+5,8,0.0,Drug 1 on
+5,9,0.0,Drug 1 on
+5,10,0.0,Drug 1 on
+5,11,0.0,Drug 1 on
+5,12,0.0,Drug 1 on
+5,13,0.0,Drug 1 on
+5,14,0.0,Drug 1 on
+5,15,0.0,Drug 1 on
+5,16,0.0,Drug holiday
+5,17,0.0,Drug holiday
+5,18,0.0,Drug holiday
+5,19,0.0,Drug holiday
+5,20,0.0,Drug holiday
+5,21,0.0,Drug holiday
+5,22,0.0,Drug holiday
+5,23,0.0,Drug holiday
+5,24,0.0,Drug holiday
+5,25,0.0,Drug holiday
+5,26,0.0,Drug holiday
+5,27,0.0,Drug holiday
+5,28,0.0,Drug holiday
+5,29,0.0,Drug holiday
+5,30,0.0,Drug holiday
+5,31,0.0,Drug 1 on
+5,32,0.0,Drug 1 on
+5,33,0.0,Drug 1 on
+5,34,0.0,Drug 1 on
+5,35,0.0,Drug 1 on
+5,36,0.0,Drug 1 on
+5,37,0.0,Drug 1 on
+5,38,0.0,Drug 1 on
+5,39,0.0,Drug 1 on
+5,40,0.0,Drug 1 on
+5,41,0.0,Drug 1 on
+5,42,0.0,Drug 1 on
+5,43,0.0,Drug 1 on
+5,44,0.0,Drug 1 on
+5,45,0.0,Drug 1 on
+6,0,0.01,start
+6,1,0.015,Drug 1 on
+6,2,0.025,Drug 1 on
+6,3,0.03,Drug 1 on
+6,4,0.02,Drug 1 on
+6,5,0.01,Drug 1 on
+6,6,0.01,Drug 1 on
+6,7,0.005,Drug 1 on
+6,8,0.005,Drug 1 on
+6,9,0.005,Drug 1 on
+6,10,0.01,Drug 1 on
+6,11,0.005,Drug 1 on
+6,12,0.005,Drug 1 on
+6,13,0.005,Drug 1 on
+6,14,0.005,Drug 1 on
+6,15,0.0,Drug 1 on
+6,16,0.0,Drug holiday
+6,17,0.0,Drug holiday
+6,18,0.0,Drug holiday
+6,19,0.0,Drug holiday
+6,20,0.0,Drug holiday
+6,21,0.0,Drug holiday
+6,22,0.0,Drug holiday
+6,23,0.0,Drug holiday
+6,24,0.0,Drug holiday
+6,25,0.0,Drug holiday
+6,26,0.0,Drug holiday
+6,27,0.0,Drug holiday
+6,28,0.0,Drug holiday
+6,29,0.0,Drug holiday
+6,30,0.0,Drug holiday
+6,31,0.0,Drug 1 on
+6,32,0.0,Drug 1 on
+6,33,0.0,Drug 1 on
+6,34,0.0,Drug 1 on
+6,35,0.0,Drug 1 on
+6,36,0.0,Drug 1 on
+6,37,0.0,Drug 1 on
+6,38,0.0,Drug 1 on
+6,39,0.0,Drug 1 on
+6,40,0.0,Drug 1 on
+6,41,0.0,Drug 1 on
+6,42,0.0,Drug 1 on
+6,43,0.0,Drug 1 on
+6,44,0.0,Drug 1 on
+6,45,0.0,Drug 1 on
+7,0,0.01,start
+7,1,0.01,Drug 1 on
+7,2,0.015,Drug 1 on
+7,3,0.02,Drug 1 on
+7,4,0.025,Drug 1 on
+7,5,0.015,Drug 1 on
+7,6,0.02,Drug 1 on
+7,7,0.025,Drug 1 on
+7,8,0.04,Drug 1 on
+7,9,0.07,Drug 1 on
+7,10,0.085,Drug 1 on
+7,11,0.07,Drug 1 on
+7,12,0.08,Drug 1 on
+7,13,0.085,Drug 1 on
+7,14,0.1,Drug 1 on
+7,15,0.12,Drug 1 on
+7,16,0.085,Drug holiday
+7,17,0.045,Drug holiday
+7,18,0.045,Drug holiday
+7,19,0.045,Drug holiday
+7,20,0.06,Drug holiday
+7,21,0.07,Drug holiday
+7,22,0.09,Drug holiday
+7,23,0.035,Drug holiday
+7,24,0.03,Drug holiday
+7,25,0.025,Drug holiday
+7,26,0.02,Drug holiday
+7,27,0.025,Drug holiday
+7,28,0.035,Drug holiday
+7,29,0.035,Drug holiday
+7,30,0.04,Drug holiday
+7,31,0.045,Drug 1 on
+7,32,0.03,Drug 1 on
+7,33,0.025,Drug 1 on
+7,34,0.035,Drug 1 on
+7,35,0.04,Drug 1 on
+7,36,0.02,Drug 1 on
+7,37,0.02,Drug 1 on
+7,38,0.02,Drug 1 on
+7,39,0.015,Drug 1 on
+7,40,0.02,Drug 1 on
+7,41,0.03,Drug 1 on
+7,42,0.025,Drug 1 on
+7,43,0.02,Drug 1 on
+7,44,0.025,Drug 1 on
+7,45,0.015,Drug 1 on

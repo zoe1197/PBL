@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Operation Last Dose</title>
+<style>
+:root{--bg:#f4f7f8;--ink:#13242b;--mut:#51666f;--line:#c9d6db;--card:#fff;--agar:#d99a1c;--res:#b3261e;--sus:#1f6f78}
+@media(prefers-color-scheme:dark){:root{--bg:#10191d;--ink:#e6eef0;--mut:#9db0b7;--line:#2b3d44;--card:#17252b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Charter,Georgia,serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}h1{font-size:2rem;margin:.2em 0}h2{font-size:1.2rem;margin:0 0 .5em}
+section{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;margin:14px 0}
+.mut,label,button,textarea,input,select{font:14px system-ui,sans-serif}.mut{color:var(--mut)}
+button{background:var(--sus);color:#fff;border:0;border-radius:4px;padding:8px 14px;cursor:pointer}button.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--agar);outline-offset:2px}
+textarea{width:100%;min-height:70px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px}
+canvas{width:100%;max-width:100%;background:var(--bg);border:1px solid var(--line);border-radius:4px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:8px 0}table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif}td,th{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left}
+details{margin:6px 0}summary{cursor:pointer}
+</style></head><body><main>
+<h1>Operation Last Dose</h1><p class="mut">Team page. Your notes save in this browser only.</p>
+<section><h2>Stage 0. Predict</h2><label for="pred">Why might the same antibiotic stop working? Predict, then sketch on paper.</label><textarea id="pred" data-save></textarea></section>
+<section><h2>Stage 2. Simulate selection</h2>
+<p>Each cell is resistant (R) or susceptible (S). Each generation the drug kills S cells with the probability you set, survivors double, and a few cells mutate to R.</p>
+<div class="row"><label>Kill rate of S cells <input id="kill" type="range" min="0" max="1" step="0.05" value="0.8"> <b id="killv">0.80</b></label>
+<label>Mutation rate <input id="mut" type="range" min="0" max="0.01" step="0.0005" value="0.002"> <b id="mutv">0.0020</b></label>
+<label>Start fraction R <input id="r0" type="number" min="0" max="1" step="0.001" value="0.005" style="width:80px"></label></div>
+<div class="row"><button id="run">Run 30 generations</button><button class="alt" id="log">Add run to evidence log</button></div>
+<canvas id="cv" width="800" height="260" role="img" aria-label="Fraction of resistant cells over 30 generations"></canvas>
+<p class="mut" id="sum" aria-live="polite"></p>
+<details><summary>Hint 1</summary>What is the selection pressure in your run?</details>
+<details><summary>Hint 2</summary>Compare two runs that differ only in kill rate.</details>
+<details><summary>Hint 3</summary>Resistant cells survive more often. What does that do to their share next generation?</details></section>
+<section><h2>Stage 3. Evidence log</h2><table id="tb"><thead><tr><th>Kill</th><th>Mutation</th><th>Start R</th><th>Gen to 50% R</th><th>Final R</th></tr></thead><tbody></tbody></table>
+<p class="mut">Model it: Hardy-Weinberg needs no selection. Which HW condition does your run break? Test a pre/post allele count with chi-square: Σ (O−E)² / E.</p>
+<label for="chi">Your chi-square setup (observed, expected, df, conclusion)</label><textarea id="chi" data-save></textarea></section>
+<section><h2>Stage 5–6. Claim, evidence, reasoning</h2>
+<label for="c">Claim: your 24-month plan</label><textarea id="c" data-save></textarea>
+<label for="e">Evidence: cite your log rows and sources</label><textarea id="e" data-save></textarea>
+<label for="r">Reasoning: link the mechanism to the evidence</label><textarea id="r" data-save></textarea>
+<label for="b">Rebuttal: strongest objection and your reply</label><textarea id="b" data-save></textarea>
+<div class="row"><button id="exp">Copy team page as text</button><span class="mut" id="msg" aria-live="polite"></span></div></section>
+</main><script>
+const $=i=>document.getElementById(i);let last=null;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+document.querySelectorAll('[data-save]').forEach(t=>{t.value=store.get('ld_'+t.id)||'';t.addEventListener('input',()=>store.set('ld_'+t.id,t.value))});
+['kill','mut'].forEach(i=>$(i).addEventListener('input',()=>{$(i+'v').textContent=(+$(i).value).toFixed(i=='kill'?2:4)}));
+function sim(){const N=1000,k=+$('kill').value,m=+$('mut').value;let R=Math.round(N*Math.min(1,Math.max(0,+$('r0').value))),S=N-R,h=[R/N];
+for(let g=0;g<30;g++){let s=0;for(let i=0;i<S;i++)if(Math.random()>k)s++;let tot=s+R;if(!tot){h.push(0);continue}
+let nR=R,nS=s;const born=Math.min(N,2*tot);nR=Math.round(born*R/tot);nS=born-nR;let mu=0;for(let i=0;i<nS;i++)if(Math.random()<m)mu++;R=nR+mu;S=nS-mu;h.push(R/(R+S))}
+return h}
+function draw(h){const c=$('cv'),x=c.getContext('2d'),W=c.width,H=c.height,p=34,st=getComputedStyle(document.body);x.clearRect(0,0,W,H);
+x.strokeStyle=st.getPropertyValue('--line');x.fillStyle=st.getPropertyValue('--mut');x.font='12px system-ui';
+for(let i=0;i<=4;i++){const y=p+(H-2*p)*i/4;x.beginPath();x.moveTo(p,y);x.lineTo(W-10,y);x.stroke();x.fillText((1-i/4).toFixed(2),2,y+4)}
+x.fillText('generation',W/2-30,H-6);x.strokeStyle='#b3261e';x.lineWidth=2.5;x.beginPath();
+h.forEach((v,i)=>{const X=p+(W-p-10)*i/30,Y=p+(H-2*p)*(1-v);i?x.lineTo(X,Y):x.moveTo(X,Y)});x.stroke();x.lineWidth=1;x.fillText('fraction resistant',p+6,p-10)}
+$('run').onclick=()=>{const h=sim();const g=h.findIndex(v=>v>=.5);last={k:$('kill').value,m:$('mut').value,r0:$('r0').value,g:g<0?'>30':g,f:h[30].toFixed(3)};draw(h);
+$('sum').textContent='Final resistant fraction: '+last.f+'. Generations to 50%: '+last.g+'. Run again: results vary. Why?'};
+$('log').onclick=()=>{if(!last){$('sum').textContent='Run a simulation first.';return}const tr=document.createElement('tr');[last.k,last.m,last.r0,last.g,last.f].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td)});$('tb').tBodies[0].appendChild(tr)};
+$('exp').onclick=async()=>{const rows=[...document.querySelectorAll('#tb tbody tr')].map(r=>[...r.cells].map(c=>c.textContent).join(' | ')).join('\n');
+const t=['PREDICTION\n'+$('pred').value,'EVIDENCE LOG (kill|mut|startR|gen50|finalR)\n'+rows,'CHI-SQUARE\n'+$('chi').value,'CLAIM\n'+$('c').value,'EVIDENCE\n'+$('e').value,'REASONING\n'+$('r').value,'REBUTTAL\n'+$('b').value].join('\n\n');
+try{await navigator.clipboard.writeText(t);$('msg').textContent='Copied.'}catch(e){$('msg').textContent='Copy blocked: select the text boxes manually.'}};
+draw([0.005]);
+</script></body></html>
