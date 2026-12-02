@@ -1,84 +1,273 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.7">
-  <style type="text/css">
-    body {background-color: #f5f7f9}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.2px 'Helvetica Neue'; color: #3b4350; -webkit-text-stroke: #3b4350}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.4px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.4px 'Helvetica Neue'; color: #1d48e6; -webkit-text-stroke: #1d48e6}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a; background-color: #ebf3ff}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a}
-    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px '.SF NS'; color: #ffffff; -webkit-text-stroke: #ffffff; background-color: #1d48e6}
-    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; font: 9.6px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a; background-color: #dfe1e6}
-    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px '.SF NS'; color: #181e2a; -webkit-text-stroke: #181e2a}
-    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.8px 'Helvetica Neue'; color: #585e6d; -webkit-text-stroke: #585e6d}
-    li.li9 {margin: 0.0px 0.0px 8.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a}
-    span.s1 {font-kerning: none}
-    span.s2 {font: 11.4px '.Apple Color Emoji UI'; font-kerning: none}
-    span.s3 {font: 11.4px 'Helvetica Neue'; font-kerning: none; color: #1d48e6; -webkit-text-stroke: 0px #1d48e6}
-    span.s4 {font-kerning: none; background-color: #ffffff}
-    span.s5 {background-color: #ffffff; -webkit-text-stroke: 0px #000000}
-    span.s6 {font: 12.0px '.SF NS'; font-kerning: none; color: #ffffff; -webkit-text-stroke: 0px #ffffff}
-    span.s7 {-webkit-text-stroke: 0px #000000}
-    span.s8 {font: 12.0px '.Apple Color Emoji UI'; font-kerning: none}
-    ul.ul1 {list-style-type: disc}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zongyi Hu | Science Teacher Application Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        body {
+            background-color: #f7f9fa;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+        header {
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #111827;
+        }
+        .subtitle {
+            color: #4b5563;
+            font-size: 1.1rem;
+            margin: 8px 0 16px;
+        }
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            font-size: 0.95rem;
+        }
+        .contact-row a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .contact-row a:hover {
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 36px;
+        }
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+            color: #111827;
+            border-left: 4px solid #2563eb;
+            padding-left: 12px;
+        }
+        .profile-statement {
+            background: #eff6ff;
+            padding: 18px 22px;
+            border-radius: 10px;
+        }
+        .project-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        .project-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+        .project-card .demo-link {
+            display: inline-block;
+            margin-top:10px;
+            background: #2563eb;
+            color:white;
+            padding:8px 16px;
+            border-radius:6px;
+            text-decoration:none;
+            font-weight:500;
+        }
+        .project-card .demo-link:hover {
+            background:#1d4ed8;
+        }
+        ul {
+            padding-left: 22px;
+            margin-top:8px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .tag-group {
+            display:flex;
+            flex-wrap:wrap;
+            gap:8px;
+            margin-top:10px;
+        }
+        .tag {
+            background:#e5e7eb;
+            padding:4px 10px;
+            border-radius:999px;
+            font-size:0.8rem;
+        }
+        .experience-item {
+            margin-bottom:20px;
+        }
+        .exp-header {
+            display:flex;
+            justify-content:space-between;
+        }
+        .exp-title {
+            font-weight:600;
+        }
+        .exp-date {
+            color:#6b7280;
+            font-size:0.9rem;
+        }
+        @media(max-width:640px){
+            .exp-header{
+                flex-direction:column;
+            }
+            h1{
+                font-size:1.7rem;
+            }
+        }
+    </style>
 </head>
 <body>
-<h1 style="margin: 0.0px 0.0px 0.0px 0.0px; font: 26.4px 'Helvetica Neue'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>[Zongyi Hu 胡宗翼]</b></span></h1>
-<p class="p2"><span class="s1">Science Teacher | PBL &amp; Inquiry-Based Science Educator</span></p>
-<p class="p3"><span class="s2">📩</span><span class="s1"> zongyi7991@163.com</span></p>
-<p class="p3"><span class="s2">📱</span><span class="s1"> +86 13540046919</span></p>
-<p class="p4"><span class="s1"><a href="https://github.com/yourusername">GitHub<span class="s3"></span></a></span></p>
-<p class="p4"><span class="s1"><a href="https://linkedin.com/in/yourname">LinkedIn<span class="s3"></span></a></span></p>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Professional Profile</b></span></h2>
-<p class="p6"><span class="s1">Passionate science educator aligned with Huitong School’s core philosophy: nurturing natural curiosity, inquiry thinking, and interdisciplinary, student-centered learning. I bring a growth-oriented, entrepreneurial mindset and a deep commitment to project-based learning, collaborative professional learning communities, and differentiated pathways that honour student interests and varied literacy/numeracy foundations. I design hands-on science units that connect content mastery to real-world problem-solving, assessment, and sustained student growth, with experience in quarterly standards-aligned progress reporting and social-emotional advisory support.</span></p>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Featured PBL Demo: Operation Last Dose (AP Biology)</b></span></h2>
-<h3 style="margin: 0.0px 0.0px 8.0px 0.0px; font: 13.8px 'Helvetica Neue'; color: #181e2a; -webkit-text-stroke: #181e2a"><span class="s4"><b>Inquiry Project | Interdisciplinary AP Biology PBL Unit</b><b></b></span></h3>
-<p class="p8"><span class="s4">A complete student-facing PBL unit built around authentic scientific inquiry, designed to help students connect core biology knowledge to problem-solving, evidence communication, and public-facing presentation — matching Huitong’s emphasis on making learning “sticky” and permanent through project work.</span></p>
-<ul class="ul1">
-  <li class="li9"><span class="s5"></span><span class="s4">Aligned with inquiry-driven, hands-on science instruction</span></li>
-  <li class="li9"><span class="s5"></span><span class="s4">Includes formative &amp; summative assessment tracking for mastery evidence</span></li>
-  <li class="li9"><span class="s5"></span><span class="s4">Built for personalised learning pathways and student agency</span></li>
-  <li class="li9"><span class="s5"></span><span class="s4">Designed for cross-subject collaboration and real-world scientific literacy</span></li>
-</ul>
-<p class="p10"><span class="s1"><a href="https://app.notion.com/p/Operation-Last-Dose-AP-Biology-PBL-Demo-429ca2790f028112bf42c34c7d33bfb0?source=copy_link">View Full PBL Demo (Notion)<span class="s6"></span></a></span></p>
-<p class="p11"><span class="s1">PBL</span></p>
-<p class="p11"><span class="s1">AP Biology</span></p>
-<p class="p11"><span class="s1">Inquiry Science</span></p>
-<p class="p11"><span class="s1">Interdisciplinary</span></p>
-<p class="p11"><span class="s1">Student Assessment</span></p>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Teaching Experience</b></span></h2>
-<p class="p12"><span class="s1"><b>[Your Job Title] | [School/Institution]</b></span></p>
-<p class="p13"><span class="s1">[Start] – [End]</span></p>
-<ul class="ul1">
-  <li class="li9"><span class="s7"></span><span class="s1">Designed and delivered hands-on, inquiry-based science lessons and PBL units aligned with curriculum scope &amp; sequence, creating engaging learning experiences for secondary students.</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">Collaborated within grade-level and professional learning communities to co-design interdisciplinary instruction, refine teaching practice, and track student learning outcomes.</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">Produced regular quarterly progress reports that document student mastery, combining project evidence and fundamental curriculum skill benchmarks.</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">Provided advisory, parent communication and ongoing relational support to foster the social, emotional, physical and intellectual growth of each learner.</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">Applied differentiated strategies to personalise learning to students’ current literacy and numeracy levels and embed student interests into unit design.</span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Education &amp; Qualifications</b></span></h2>
-<ul class="ul1">
-  <li class="li9"><span class="s7"><b></b></span><span class="s1"><b>Master’s Degree, [Your Field]</b> | [University Name]</span></li>
-  <li class="li9"><span class="s7"><b></b></span><span class="s1"><b>Bachelor’s Degree, [Your Field]</b> | [University Name]</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">English language proficiency for full-medium instruction</span></li>
-  <li class="li9"><span class="s7"></span><span class="s1">[Add your teaching certification / license here]</span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Core Competencies</b></span></h2>
-<ul class="ul1">
-  <li class="li9"><span class="s7"></span><span class="s8">✅</span><span class="s1"> Core Curriculum: Hands-on science &amp; tech unit planning, standards-based assessment, quarterly mastery reporting</span></li>
-  <li class="li9"><span class="s7"></span><span class="s8">✅</span><span class="s1"> Global Perspectives: Real-world scientific inquiry, evidence-based argumentation</span></li>
-  <li class="li9"><span class="s7"></span><span class="s8">✅</span><span class="s1"> Personalized Pathways: Differentiation, student-interest driven unit design</span></li>
-  <li class="li9"><span class="s7"></span><span class="s8">✅</span><span class="s1"> Beyond the Core: PLC collaboration, advisory, family communication, social-emotional learning support</span></li>
-  <li class="li9"><span class="s7"></span><span class="s8">✅</span><span class="s1"> Growth mindset: Self-reflective practitioner, continuous professional learning, innovative &amp; entrepreneurial teaching approach</span></li>
-</ul>
-<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 15.6px '.SF NS'; color: #0e121d; -webkit-text-stroke: #0e121d"><span class="s1"><b>Additional Information</b></span></h2>
-<p class="p8"><span class="s1">Comfortable working as a core classroom teacher, co-planning cross-subject interdisciplinary projects, and iterating units based on student work and peer feedback. Committed to risk-taking and innovation in teaching practice as valued by Huitong School.</span></p>
+    <div class="container">
+        <header>
+            <h1>Zongyi Hu (胡宗翼)</h1>
+            <div class="subtitle">Science & Math Educator | PBL & Inquiry‑Based Teaching</div>
+            <div class="contact-row">
+                <span>📩 zongyi7991@163.com</span>
+                <a href="https://github.com/zoe1197" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/zongyi-hu-zoe/" target="_blank">LinkedIn</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Profile</h2>
+            <div class="profile-statement">
+                Passionate interdisciplinary educator with a MSc in Computational Ecology & Evolution, solid background in biology and mathematics international curricula (AP, A‑Level, DSE, SACE). I embrace student‑centered project‑based learning, collaborative PLC work, differentiated instruction and social‑emotional student support. My research background strengthens my capacity to design authentic, inquiry‑driven science units that connect textbook knowledge with real‑world scientific practice. I hold an IB Biology workshop certification and keep iterating teaching materials with growth‑mindset reflection.
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured PBL Demo: Operation Last Dose (AP Biology)</h2>
+            <div class="project-card">
+                <h3>Inquiry Project | Interdisciplinary AP Biology PBL Unit</h3>
+                <p>A complete student‑centered PBL unit built around authentic scientific inquiry. It links core AP Biology content to real‑world problem‑solving, evidence reasoning and public communication, emphasizing deep, sticky long‑term understanding.</p>
+                <ul>
+                    <li>Designed for hands‑on inquiry science pedagogy</li>
+                    <li>Embedded formative & summative assessment to capture mastery evidence</li>
+                    <li>Supports personalised learning pathways and student agency</li>
+                    <li>Ready for cross‑subject collaboration and scientific literacy building</li>
+                </ul>
+                <a class="demo-link" href="https://app.notion.com/p/Operation-Last-Dose-AP-Biology-PBL-Demo-429ca2790f028112bf42c34c7d33bfb0?source=copy_link" target="_blank">View Full PBL Demo (Notion)</a>
+                <div class="tag-group">
+                    <span class="tag">PBL</span>
+                    <span class="tag">AP Biology</span>
+                    <span class="tag">Inquiry Science</span>
+                    <span class="tag">Interdisciplinary</span>
+                    <span class="tag">Standards‑based Assessment</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Teaching Experience</h2>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Math & Science Bilingual Teacher | Guangzhou Weixue 100 Education Technology</div>
+                    <div class="exp-date">Mar 2026 – Present</div>
+                </div>
+                <ul>
+                    <li>Deliver bilingual instruction for A‑Level Pure Math, AP Calculus and AP Statistics for secondary international curriculum students.</li>
+                    <li>Design differentiated learning materials and support individual student progress.</li>
+                    <li>Maintain effective communication with students and families to track learning well‑being and academic growth.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">AP Math Teacher | ShiShi Middle School (Chengdu)</div>
+                    <div class="exp-date">Feb 2025 – Aug 2025</div>
+                </div>
+                <ul>
+                    <li>Taught AP Calculus & AP Statistics for high‑school students.</li>
+                    <li>Managed home‑school communication and paid attention to students’ mental‑health and social‑emotional needs.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">SACE Math Bilingual Teacher | Weiming School (Chengdu)</div>
+                    <div class="exp-date">Jan 2024 – May 2024</div>
+                </div>
+                <ul>
+                    <li>High‑school SACE mathematics bilingual teaching, home‑school liaison; worked as A‑Level exam invigilator.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">DSE Biology & Primary Math Teacher | GDUFS International School (Guangzhou)</div>
+                    <div class="exp-date">Aug 2023 – Nov 2023</div>
+                </div>
+                <ul>
+                    <li>Bilingual teaching for Grade‑10 DSE Biology and Grade‑3 primary mathematics; regular parent‑teacher communication.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Research Experience</h2>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Imperial College London MSc Research: Microbial Thermal Response Patterns</div>
+                    <div class="exp-date">Apr 2021 – Sep 2021</div>
+                </div>
+                <ul>
+                    <li>Fitted microbial growth curves against Arrhenius model using R‑language, compared inter‑specific and intra‑specific temperature adaptation strategies.</li>
+                    <li>Generated kinetic parameters for competition‑driven microbial evolutionary modelling.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Undergraduate Research: Siberian Sturgeon NMU Gene Cloning & Tissue Distribution</div>
+                    <div class="exp-date">May 2019 – May 2020</div>
+                </div>
+                <ul>
+                    <li>Performed PCR amplification, gene sequencing and qRT‑PCR assays; investigated neuromedin‑U function on brain‑gut axis in sturgeon.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <ul>
+                <li><strong>M.Sc. Computational Methods in Ecology and Evolution</strong>, Imperial College London, 2020‑2021</li>
+                <li><strong>B.Sc. Aquaculture</strong>, Sichuan Agricultural University, 2016‑2020</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills & Certificates</h2>
+            <ul>
+                <li>Curriculum: AP / A‑Level / DSE / SACE Math & Biology; IBDP Biology workshop completed</li>
+                <li>Tools: Python, R, Git, LaTeX, Linux, HPC, Office Suite</li>
+                <li>Certificates: Mandarin Level‑2A, National Computer Rank Examination</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Core Strengths for Science Teacher Role</h2>
+            <ul>
+                <li>✅ Inquiry‑oriented lesson & PBL unit design with real‑world scientific research background</li>
+                <li>✅ Differentiated bilingual instruction for secondary international‑curriculum learners</li>
+                <li>✅ Home‑school liaison & social‑emotional support for student wellbeing</li>
+                <li>✅ Collaborative mindset for professional‑learning‑community lesson co‑planning</li>
+                <li>✅ Growth‑mindset reflective practitioner, iterating teaching resources continuously</li>
+            </ul>
+        </section>
+
+    </div>
 </body>
 </html>
+
