@@ -12,13 +12,13 @@
 - 2: Missing control OR no replication
 - 1: Simulation parameters chosen arbitrarily with no research question
 
-##3. Pragmatism (Uncertainty & Model Limitation)
+## 3. Pragmatism (Uncertainty & Model Limitation)
 -4: Explicitly discusses single-locus simplification, sampling error, what evidence cannot answer
 -3: Notes one limitation
 -2: Mentions limitation but cannot explain its impact
 -1: Treats simulation output as perfect real-world truth
 
-##4. Persuasion (Stakeholder Communication, CER)
+## 4. Persuasion (Stakeholder Communication, CER)
 -4: Claim sharp, evidence cited with specific numbers, reasoning tailored for non-expert conservation audience
 -3: CER complete, communication clear
 -2: Claim weak, evidence vague
